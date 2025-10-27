@@ -1,25 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import MainPage from "./Components/MainPage.jsx";
+import Resume1 from "./Components/Resume1.jsx";
+import Resume2 from "./Components/Resume2.jsx";
 
-function App() {
+// function App() {
+//   return (
+//     <Router>
+//       <Routes>
+//         <Route path="/" element={<MainPage />} />
+//         <Route path="/resume1" element={<Resume1 />} />
+//         <Route path="/resume2" element={<Resume2 />} />
+//       </Routes>
+//     </Router>
+//   );
+// }
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+      <div className="app">
+        <Routes> 
+          <Route path="/" element={<MainPage />} />
+         <Route path="/resume1" element={<Resume1 />} />
+         <Route path="/resume2" element={<Resume2 />} />
+        </Routes>
+      </div>
   );
-}
-
+};
 export default App;
